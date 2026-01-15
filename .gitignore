@@ -1,0 +1,9 @@
+# Ignore everything except -nobg.png images in the ls equipment bgs folder
+*
+!.gitignore
+!README.md
+
+# Include only -nobg.png images
+!ls equipment bgs/
+ls equipment bgs/*
+!ls equipment bgs/*-nobg.png
